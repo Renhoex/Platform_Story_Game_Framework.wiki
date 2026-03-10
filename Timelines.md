@@ -35,3 +35,7 @@ You can set a timeline to activate when the scene begins by setting `Global.sequ
 
 In the stage handler you can set what timeline to execute when the scene starts.
 
+***
+## Dialogic interactions
+When a timeline manager activates a dialogic timeline it will hook the signal calls into the `_on_dialogic_signal()` function
+You can write your own dialogic call but the only default value that can be passed in the signal is "continue_timeline" which will advance the timeline sequence by 1 step if the sequence is set to pause when a Dialogic Timeline is triggered.
